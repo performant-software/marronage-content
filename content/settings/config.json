@@ -26,7 +26,7 @@
     {
       "name": "Coastal Southern Caribbean",
       "layer_type": "raster",
-      "url": "https://api.maptiler.com/tiles/01a22846-ae17-7712-b3f7-517fd2b6c53d/?key=INSERT_YOUR_OWN_API_KEY#6.0/20.01852/-78.43668",
+      "url": "https://api.maptiler.com/tiles/01a22846-ae17-7712-b3f7-517fd2b6c53d/tiles.json?key=IzTcrdcuCUaz4QpxtvVK",
       "overlay": true,
       "default": true
     },
