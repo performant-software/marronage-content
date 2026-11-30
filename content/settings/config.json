@@ -31,10 +31,11 @@
       "default": true
     },
     {
-      "name": "Maptiler Aquarelle",
+      "name": "Cimarrón Project Base Map",
       "layer_type": "vector",
-      "url": "https://api.maptiler.com/maps/aquarelle-v4/style.json?key=qEzqGO7SrpCBbB6CIxF0",
-      "default": false
+      "url": "https://api.maptiler.com/maps/01a22a5c-c2c7-747f-ae42-956c316c7c39/style.json?key=IzTcrdcuCUaz4QpxtvVK",
+      "overlay": true,
+      "default": true
     }
   ],
   "search": [
