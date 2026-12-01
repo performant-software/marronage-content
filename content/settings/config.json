@@ -29,13 +29,6 @@
       "url": "https://api.maptiler.com/tiles/01a22846-ae17-7712-b3f7-517fd2b6c53d/tiles.json?key=IzTcrdcuCUaz4QpxtvVK",
       "overlay": true,
       "default": true
-    },
-    {
-      "name": "Base Layer Map",
-      "layer_type": "vector",
-      "url": "https://api.maptiler.com/maps/01a22a5c-c2c7-747f-ae42-956c316c7c39/style.json?key=IzTcrdcuCUaz4QpxtvVK",
-      "overlay": true,
-      "default": true
     }
   ],
   "search": [
