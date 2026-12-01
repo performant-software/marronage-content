@@ -31,7 +31,7 @@
       "default": true
     },
     {
-      "name": "Cimarrón Project Base Map",
+      "name": "Base Layer Map",
       "layer_type": "vector",
       "url": "https://api.maptiler.com/maps/01a22a5c-c2c7-747f-ae42-956c316c7c39/style.json?key=IzTcrdcuCUaz4QpxtvVK",
       "overlay": true,
