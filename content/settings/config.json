@@ -59,7 +59,7 @@
       ],
       "map": {
         "geometry": "geometry",
-        "max_zoom": 14,
+        "max_zoom": 12,
         "zoom_to_place": true
       },
       "result_card": {
