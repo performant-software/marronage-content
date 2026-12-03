@@ -31,17 +31,17 @@
       "default": true
     },
     {
+      "name": "Cleaned Base Layer",
+      "layer_type": "vector",
+      "url": "https://api.maptiler.com/maps/01a232f0-34d4-7333-b733-fe2f1c720af9/style.json?key=IzTcrdcuCUaz4QpxtvVK",
+      "overlay": false,
+      "default": false
+    },
+    {
       "name": "Maptiler Aquarelle",
       "layer_type": "vector",
       "url": "https://api.maptiler.com/maps/aquarelle-v4/style.json?key=qEzqGO7SrpCBbB6CIxF0",
       "default": false
-    },
-    {
-      "name": "Cleaned Base Layer",
-      "layer_type": "vector",
-      "url": "https://api.maptiler.com/maps/01a232f0-34d4-7333-b733-fe2f1c720af9/style.json?key=IzTcrdcuCUaz4QpxtvVK",
-      "overlay": true,
-      "default": true
     }
   ],
   "search": [
