@@ -6,8 +6,8 @@
   "secondary_color": "#417505",
   "tertiary_color": "#84A166",
   "content_color": "#040404",
-  "content_alternate": "#000000",
-  "content_inverse": "#000000",
+  "content_alternate": "#FFFFFF",
+  "content_inverse": "#FFFFFF",
   "header": {
     "hide_title": false
   },
